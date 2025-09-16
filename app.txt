@@ -4,3 +4,4 @@ Hello from main
 menu greeting accepted
 
 login form
+client-side validation
